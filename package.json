@@ -1,0 +1,12 @@
+{
+  "name": "chess-magic-server",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Server online Chess Magic (akun, teman, matchmaking, ranked, turnamen). Tanpa dependensi.",
+  "main": "server.js",
+  "engines": { "node": ">=22.13" },
+  "scripts": {
+    "start": "node server.js",
+    "test": "node test/server.test.js"
+  }
+}
